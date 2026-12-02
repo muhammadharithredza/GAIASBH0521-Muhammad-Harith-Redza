@@ -1,0 +1,21 @@
+# Week 9 packages: RAG (9.2), agents (9.3), memory + middleware (9.4), MCP (9.5) and the FastAPI RAG endpoint in backend/
+langchain
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+langchain-mongodb
+langchain-mcp-adapters
+langgraph
+langgraph-checkpoint-postgres
+langsmith
+mcp<2
+pymongo
+pypdf
+python-dotenv
+tavily-python
+requests
+sqlalchemy
+psycopg[binary]
+fastapi[standard]
+uvicorn[standard]
+certifi; sys_platform == "darwin"

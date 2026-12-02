@@ -1,0 +1,27 @@
+<!-- Example 04: Higher-order function - a function that takes another function (callback) as an argument -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher Order Function</title>
+    <script>
+        // Callback function, passed as a parameter in the higher order function
+        function callbackFunction() {
+            console.log("I am a callback function");
+        }
+
+        // Higher order function
+        function higherOrderFunction(func) {
+            console.log("I am higher order function");
+            func();
+        }
+
+        higherOrderFunction(callbackFunction);
+    </script>
+</head>
+<body>
+    <h1>Higher Order Function</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

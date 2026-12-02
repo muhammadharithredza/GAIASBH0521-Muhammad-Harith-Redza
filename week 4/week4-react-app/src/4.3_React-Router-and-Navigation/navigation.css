@@ -1,0 +1,19 @@
+/* Styling for the navigation links - the "active" class is added by NavLink when its route matches */
+nav ul, .navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+nav a.active {
+  background-color: #007bff;
+  color: white;
+}

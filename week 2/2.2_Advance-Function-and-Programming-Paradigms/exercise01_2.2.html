@@ -1,0 +1,137 @@
+<!-- Exercise 01: Team management - apply and contrast OOP, recursive, functional and asynchronous programming -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Management Paradigms</title>
+    <script>
+        const rawTeamData = [
+            { id: 1, firstName: "Steve", lastName: "Liam", hobbies: ["Reading", "Music"], favouriteFoods: ["Pizza"], pets: ["Cat"] },
+            { id: 2, firstName: "Emily", lastName: "Rose", hobbies: ["Painting", "Hiking"], favouriteFoods: ["Pasta", "Salad"], pets: ["Dog", "Bird"] },
+            { id: 3, firstName: "David", lastName: "Miller", hobbies: ["Gaming"], favouriteFoods: ["Burger", "Fries"], pets: [] },
+            { id: 4, firstName: "Jessica", lastName: "Brown", hobbies: ["Cooking", "Gardening", "Music"], favouriteFoods: ["Sushi", "Steak"], pets: ["Rabbit"] },
+            { id: 5, firstName: "Michael", lastName: "Davis", hobbies: ["Photography", "Hiking"], favouriteFoods: ["Tacos"], pets: ["Hamster", "Dog"] },
+            { id: 6, firstName: "Olivia", lastName: "Wilson", hobbies: ["Yoga", "Writing", "Music"], favouriteFoods: ["Soup", "Sandwich"], pets: ["Fish"] }
+        ];
+
+        // ---------- 1. Object Oriented Programming ----------
+        console.log("--- 1. The OOP Foundation ---");
+
+        class TeamMember {
+            constructor(data) {
+                this._id = data.id;
+                this._firstName = data.firstName;
+                this._lastName = data.lastName;
+                this._hobbies = [...data.hobbies];
+                this._favouriteFoods = [...data.favouriteFoods];
+                this._pets = [...data.pets];
+            }
+
+            // Returns "LastName, FirstName"
+            fullName() {
+                return `${this._lastName}, ${this._firstName}`;
+            }
+
+            // true if the hobbies array includes the given hobby
+            hasHobby(hobby) {
+                return this._hobbies.includes(hobby);
+            }
+
+            // Adds a new pet (state mutation)
+            addPet(petName) {
+                this._pets.push(petName);
+                console.log(`${this._firstName} ${this._lastName} now has a new pet: ${petName}`);
+            }
+
+            // "Steve Liam has 2 hobbies and 1 pet(s)."
+            getSummary() {
+                return `${this._firstName} ${this._lastName} has ${this._hobbies.length} hobbies and ${this._pets.length} pet(s).`;
+            }
+
+            // ---------- 2. Recursive ----------
+            // Clear the pets array using recursion
+            clearPetsRecursive() {
+                // Base case: stop when the pets array is empty
+                if (this._pets.length === 0) {
+                    console.log(`${this._firstName}'s pets array is now empty.`);
+                    return;
+                }
+                // Recursive step: remove one pet and call the method again
+                const removedPet = this._pets.pop();
+                console.log(`Removed pet: ${removedPet}`);
+                this.clearPetsRecursive();
+            }
+        }
+
+        // Instantiate team members
+        const members = [];
+        for (let i = 0; i < rawTeamData.length; i++) {
+            members.push(new TeamMember(rawTeamData[i]));
+        }
+        console.log(`Created ${members.length} TeamMember instances.`);
+
+        console.log("Member 1 full name:", members[0].fullName());
+        console.log("Member 1 has Music hobby:", members[0].hasHobby("Music"));
+        console.log("Member 2 summary:", members[1].getSummary());
+
+        members[2].addPet("Snake");
+        console.log("Member 3 summary after addPet:", members[2].getSummary());
+
+        console.log("\n--- 2. Recursive ---");
+        members[1].clearPetsRecursive();
+        console.log("Member 2 summary after clearing pets:", members[1].getSummary());
+
+        // ---------- 3. Functional Programming ----------
+        console.log("\n--- 3. Functional Programming ---");
+
+        // Pure function: no side effects, same input gives same output
+        const countHobbies = (data) => data.hobbies.length;
+
+        // Higher-order function: takes the logic as a function
+        const findMembers = (team, logic) => {
+            const output = [];
+            for (let i = 0; i < team.length; i++) {
+                if (logic(team[i])) {
+                    output.push(`${team[i].firstName} ${team[i].lastName}`);
+                }
+            }
+            return output;
+        };
+
+        // Currying: create a reusable "has hobby" check
+        const likes = (hobby) => (data) => data.hobbies.includes(hobby);
+
+        console.log("Members who like Music:", findMembers(rawTeamData, likes("Music")));
+        console.log("Members who like Hiking:", findMembers(rawTeamData, likes("Hiking")));
+        console.log("Members with 3 or more hobbies:", findMembers(rawTeamData, (data) => countHobbies(data) >= 3));
+
+        // ---------- 4. Asynchronous Programming ----------
+        console.log("\n--- 4. Asynchronous Programming ---");
+
+        const apiUrl = "https://jsonplaceholder.typicode.com/users";
+
+        function fetchExtraDetails(url, callback) {
+            fetch(url)
+                .then(response => response.json())
+                .then(data => callback(data))
+                .catch(error => console.log("Failed to fetch details:", error));
+        }
+
+        fetchExtraDetails(apiUrl, (users) => {
+            console.log("--- Additional details from the API ---");
+            for (let i = 0; i < members.length; i++) {
+                // Match each team member with an API user by id
+                const details = users[members[i]._id - 1];
+                console.log(`${members[i].fullName()} | email: ${details.email} | city: ${details.address.city}`);
+            }
+        });
+
+        console.log("This line runs before the API data arrives.");
+    </script>
+</head>
+<body>
+    <h1>Team Management Paradigms</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!-- Example 04: Control flow - switch statement with a string input -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>switch (String Input)</title>
+    <script>
+        let grade = String(prompt("Enter your grade (for example A or etc):")).toUpperCase();
+
+        switch (grade) {
+            case "A":
+                console.log("Excellent!");
+                break;
+            case "B":
+                console.log("Good job!");
+                break;
+            case "C":
+                console.log("You passed!");
+                break;
+            default:
+                console.log("Keep trying!");
+                break;
+        }
+    </script>
+</head>
+<body>
+    <h1>switch (String Input)</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

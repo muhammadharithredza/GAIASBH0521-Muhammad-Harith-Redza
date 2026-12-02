@@ -1,0 +1,55 @@
+/* Exercise 01: external stylesheet for exercise01_1.3.6.html (card-like look) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 320px;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #39739d;
+}
+
+h1 {
+    color: #333333;
+    font-size: 22px;
+}
+
+p {
+    color: #666666;
+}
+
+.subtitle {
+    font-style: italic;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e1ecf4;
+    color: #39739d;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin: 5px;
+}

@@ -1,0 +1,24 @@
+<!-- Example 06: Constant object - the const object cannot be reassigned, but its properties can be modified -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constant Object</title>
+    <script>
+        const person = {
+            name: "Alice",
+            age: 30
+        };
+        console.log(person); // before reassign
+
+        person.age = 31;
+        person.city = "New York";
+        console.log(person); // { name: "Alice", age: 31, city: "New York" }
+    </script>
+</head>
+<body>
+    <h1>Constant Object</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

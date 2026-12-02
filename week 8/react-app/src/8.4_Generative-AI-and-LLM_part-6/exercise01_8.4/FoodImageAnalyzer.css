@@ -1,0 +1,134 @@
+/* Exercise 1 (frontend): styles for the Food Image Analyzer */
+.food-analyzer {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+}
+
+.food-analyzer h1 {
+  margin: 0;
+  text-align: center;
+}
+
+.food-analyzer .subtitle {
+  text-align: center;
+  opacity: 0.75;
+}
+
+.food-analyzer .columns {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.food-analyzer .panel {
+  border: 1px solid #c4c9d4;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.food-analyzer h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.food-analyzer .drop-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 260px;
+  padding: 12px;
+  border: 2px dashed #9aa3b2;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.food-analyzer .drop-zone.dragging {
+  border-color: #2e7d32;
+  background: rgba(46, 125, 50, 0.08);
+}
+
+.food-analyzer .drop-zone input {
+  display: none;
+}
+
+.food-analyzer .drop-zone img {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 6px;
+}
+
+.food-analyzer .hint,
+.food-analyzer .file-name {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.food-analyzer .buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.food-analyzer button {
+  flex: 1;
+  padding: 10px;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: #2e7d32;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.food-analyzer button.secondary {
+  color: #2e7d32;
+  background: #e8f3e9;
+}
+
+.food-analyzer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.food-analyzer .error {
+  margin: 12px 0 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #fdecea;
+  color: #b3261e;
+}
+
+/* The analysis is markdown text (headings and a table), so keep its line breaks and use a monospace font so the table columns line up */
+.food-analyzer .analysis {
+  max-height: 65vh;
+  overflow: auto;
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.food-analyzer .placeholder {
+  opacity: 0.6;
+}
+
+.food-analyzer .note {
+  display: block;
+  margin-top: 12px;
+  opacity: 0.6;
+}
+
+@media (max-width: 800px) {
+  .food-analyzer .columns {
+    grid-template-columns: 1fr;
+  }
+}

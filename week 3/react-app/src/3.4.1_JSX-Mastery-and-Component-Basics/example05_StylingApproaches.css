@@ -1,0 +1,6 @@
+/* Example 05: CSS file for the CSS classes styling approach */
+.primary-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+}

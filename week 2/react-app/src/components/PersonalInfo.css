@@ -1,0 +1,31 @@
+/* Exercise 03 (2.3): custom CSS file for the PersonalInfo component */
+.personal-info {
+  max-width: 360px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.personal-info-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.personal-info-name {
+  color: #39739d;
+}
+
+.personal-info-hobbies {
+  list-style: none;
+  padding: 0;
+}
+
+.personal-info-time {
+  color: gray;
+  font-style: italic;
+}

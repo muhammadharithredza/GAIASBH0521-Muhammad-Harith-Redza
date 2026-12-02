@@ -1,0 +1,10 @@
+# Week 7 packages (LangChain + Gemini scripts and the FastAPI apps in backend/)
+# The Cloud Run / Cloud SQL folders in backend/7.1.x have their own requirements.txt
+langchain
+langchain-community
+langchain-google-genai
+python-dotenv
+fastapi[standard]
+uvicorn[standard]
+pypdf
+python-multipart

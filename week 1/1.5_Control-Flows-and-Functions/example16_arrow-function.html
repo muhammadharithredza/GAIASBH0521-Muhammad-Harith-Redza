@@ -1,0 +1,29 @@
+<!-- Example 16: Arrow function - an anonymous function with a shorter syntax -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function</title>
+    <script>
+        let greet = () => "Good Morning";
+        let message = greet();
+        console.log(message); // Good Morning
+
+        let addition = (num1, num2) => num1 + num2;
+        let calcResult = addition(5, 6);
+        console.log(calcResult); // 11
+
+        let num = 12;
+        let checkEven = (num % 2 === 0) ?
+            () => console.log("Even") :
+            () => console.log("Odd");
+
+        checkEven(); // Even
+    </script>
+</head>
+<body>
+    <h1>Arrow Function</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!-- Example 05: Calculate area and diameter from a given radius WITHOUT a higher-order function (repeating pattern) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Without Higher Order Function</title>
+    <script>
+        const radius = [1, 2, 3];
+
+        // Function to calculate area of the circle
+        const calculateArea = function (radius) {
+            const output = [];
+            for (let i = 0; i < radius.length; i++) {
+                output.push(Math.PI * radius[i] * radius[i]);
+            }
+            return output;
+        };
+
+        // Function to calculate diameter of the circle
+        const calculateDiameter = function (radius) {
+            const output = [];
+            for (let i = 0; i < radius.length; i++) {
+                output.push(2 * radius[i]);
+            }
+            return output;
+        };
+
+        console.log(calculateArea(radius));
+        console.log(calculateDiameter(radius));
+    </script>
+</head>
+<body>
+    <h1>Without Higher Order Function</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

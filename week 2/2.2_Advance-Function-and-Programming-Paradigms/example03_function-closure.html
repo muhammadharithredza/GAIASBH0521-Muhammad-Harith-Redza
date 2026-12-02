@@ -1,0 +1,32 @@
+<!-- Example 03: Function closure - the counter is private and can only be accessed via the myCounter function -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Closure</title>
+    <script>
+        function myCounter() {
+            let counter = 0;
+            return function () {
+                counter++;
+                return counter;
+            };
+        }
+
+        const add = myCounter();
+
+        // Private variable memory
+        console.log("The global counter is: " + add()); // 1
+        console.log("The global counter is: " + add()); // 2
+        console.log("The global counter is: " + add()); // 3
+
+        // Trying to access private memory
+        console.log("Accessing counter " + counter); // Uncaught ReferenceError: counter is not defined
+    </script>
+</head>
+<body>
+    <h1>Function Closure</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

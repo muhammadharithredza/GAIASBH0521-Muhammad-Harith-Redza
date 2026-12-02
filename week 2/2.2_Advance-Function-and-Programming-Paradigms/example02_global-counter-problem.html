@@ -1,0 +1,30 @@
+<!-- Example 02: Function closure - the problem: any code on the page can change a global counter without calling add() -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Counter Problem</title>
+    <script>
+        // Initiate counter
+        let counter = 0;
+
+        // Function to increment counter
+        function add() {
+            counter += 1;
+        }
+
+        // Call add() 3 times
+        add();
+        add();
+        add();
+
+        console.log("The global counter is: " + counter); // 3
+        counter = 100; // any code can change it directly
+    </script>
+</head>
+<body>
+    <h1>Global Counter Problem</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

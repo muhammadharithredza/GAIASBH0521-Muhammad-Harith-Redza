@@ -1,0 +1,30 @@
+<!-- Example 07: Programming paradigm - recursion (a function calls itself), an alternative to a for loop -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursive</title>
+    <script>
+        let counter = 10;
+
+        function reduceToZero(n) {
+            // Recursive stopper - base condition
+            if (n === 0) {
+                console.log("It's Time");
+                return;
+            }
+            console.log("Current value is: " + n);
+
+            // Recursive calling
+            reduceToZero(n - 1);
+        }
+
+        reduceToZero(counter);
+    </script>
+</head>
+<body>
+    <h1>Recursive</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

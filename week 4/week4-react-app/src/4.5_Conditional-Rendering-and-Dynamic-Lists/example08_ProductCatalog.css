@@ -1,0 +1,41 @@
+/* Styling for Example 8: Product Catalog */
+.product-catalog .filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.product-catalog .filters h3 {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.product-catalog .price-range input {
+  width: 80px;
+}
+
+.product-catalog .sort-controls {
+  margin-top: 10px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.product-grid .product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.product-grid .price {
+  font-weight: bold;
+}
+
+.product-grid .category {
+  color: #666;
+  text-transform: capitalize;
+}

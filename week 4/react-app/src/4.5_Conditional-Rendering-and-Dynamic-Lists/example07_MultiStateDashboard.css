@@ -1,0 +1,45 @@
+/* Styling for Example 7: Multi-State Dashboard */
+.dashboard header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard .user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dashboard .user-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.error-banner {
+  background-color: #fdecea;
+  border: 1px solid #f5c2c0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.admin-panel button {
+  margin-right: 8px;
+}
+
+.notification {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 4px;
+}
+
+.notification.success {
+  background-color: #e6f4ea;
+}
+
+.notification.info {
+  background-color: #e8f0fe;
+}

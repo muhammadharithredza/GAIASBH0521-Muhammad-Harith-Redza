@@ -1,0 +1,11 @@
+# Week 10 packages
+# 10.3 OpenCV examples 01-04
+opencv-python
+numpy
+# 10.3 example 05 (image restoration)
+scikit-image
+scipy
+matplotlib
+# 10.4 and 10.5 (YOLO training, prediction and validation)
+ultralytics
+# Label Studio (10.4) is best installed in its own virtual environment: pip install label-studio

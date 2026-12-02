@@ -1,0 +1,8 @@
+fastapi[standard]
+uvicorn[standard]
+sqlalchemy
+python-dotenv
+pydantic-settings
+cloud-sql-python-connector
+pg8000
+certifi

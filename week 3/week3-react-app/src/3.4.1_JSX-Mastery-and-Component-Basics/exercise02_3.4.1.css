@@ -1,0 +1,52 @@
+/* Exercise 02 (3.4.1): styles for the user dashboard layout */
+.dashboard {
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.dashboard-header {
+  background-color: #39739d;
+  color: white;
+  padding: 10px 20px;
+}
+
+.dashboard-body {
+  display: flex;
+}
+
+.dashboard-sidebar {
+  width: 180px;
+  background-color: #f2f2f2;
+  padding: 15px;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 15px;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+}
+
+.stat-card {
+  flex: 1;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.dashboard-footer {
+  background-color: #333333;
+  color: white;
+  padding: 10px 20px;
+}
+
+.dashboard-footer a {
+  color: #e1ecf4;
+  margin-right: 15px;
+}

@@ -1,0 +1,77 @@
+<!-- Coding Exercise 2: Team member profile functions - full name, vowel count, food lover check and pet keeper check -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Member Profile Functions</title>
+    <script>
+        let teamMember1 = {
+            firstName: "Alice",
+            lastName: "Johnson",
+            hobbies: ["Reading", "Hiking", "Coding"],
+            favoriteFoods: ["Pizza", "Sushi", "Chocolate"],
+            pets: ["Dog", "Cat"]
+        };
+
+        let teamMember2 = {
+            firstName: "Bob",
+            lastName: "Smith",
+            hobbies: ["Gaming", "Photography"],
+            favoriteFoods: ["Burgers", "Pasta"],
+            pets: []
+        };
+
+        let teamMember3 = {
+            firstName: "Charlie",
+            lastName: "Brown",
+            hobbies: ["Drawing", "Music", "Cooking"],
+            favoriteFoods: ["Tacos"],
+            pets: ["Parrot"]
+        };
+
+        // 1. Full Name Display
+        function getFullName(member) {
+            return `${member.firstName} ${member.lastName}`;
+        }
+
+        // 2. Full Name Vowel Count
+        function countVowels(member) {
+            let fullName = getFullName(member).toLowerCase();
+            let vowels = "aeiou";
+            let count = 0;
+            for (let i = 0; i < fullName.length; i++) {
+                if (vowels.includes(fullName[i])) {
+                    count++;
+                }
+            }
+            return count;
+        }
+
+        // 3. Food Lover Check (more than one favourite food)
+        function isFoodLover(member) {
+            return member.favoriteFoods.length > 1;
+        }
+
+        // 4. Pet Lover Check (more than one pet)
+        let isPetKeeper = (member) => member.pets.length > 1;
+
+        // Display the information of each member
+        function displayMember(member) {
+            console.log(`--- Team Member: ${getFullName(member)} ---`);
+            console.log("Full Name: " + getFullName(member));
+            console.log("Vowel Count: " + countVowels(member));
+            console.log("Is Food Lover: " + isFoodLover(member));
+            console.log("Is Pet Keeper: " + isPetKeeper(member));
+        }
+
+        displayMember(teamMember1);
+        displayMember(teamMember2);
+        displayMember(teamMember3);
+    </script>
+</head>
+<body>
+    <h1>Team Member Profile Functions</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

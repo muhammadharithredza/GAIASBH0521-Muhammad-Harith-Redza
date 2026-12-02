@@ -1,0 +1,133 @@
+<!-- Exercise 01: Profile Card with CSS - style the given HTML outline using internal CSS -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Card</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Light blue background, card centered on the page */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #e6f2ff;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* White card */
+        .profile-card {
+            width: 340px;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #cccccc;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Purple name heading (ID selector) */
+        #profile-name {
+            color: purple;
+            text-align: center;
+            margin: 10px 0 0;
+        }
+
+        /* Gray italic job title (class selector) */
+        .job-title {
+            color: gray;
+            font-style: italic;
+            text-align: center;
+            margin: 0 0 15px;
+        }
+
+        /* Bio section with light gray background (ID selector) */
+        #bio {
+            background-color: #f2f2f2;
+            padding: 10px;
+            font-size: 13px;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        /* Yellow-background section headers (descendant selector) */
+        .profile-card h3 {
+            background-color: yellow;
+            padding: 6px;
+            font-size: 14px;
+        }
+
+        .skills h3 {
+            color: red;
+        }
+
+        /* Colored input fields (attribute selectors) */
+        input {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 8px;
+            margin-bottom: 8px;
+            border-radius: 4px;
+        }
+
+        input[type="email"] {
+            border: 2px solid blue;
+        }
+
+        input[type="tel"] {
+            border: 2px solid green;
+        }
+
+        /* Skill tags that grow on hover */
+        .skill {
+            display: inline-block;
+            background-color: green;
+            color: white;
+            padding: 4px 10px;
+            margin: 3px;
+            border-radius: 12px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .skill:hover {
+            transform: scale(1.2);
+        }
+
+        .highlight-skill {
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <h2 id="profile-name">Muhammad Harith Redza</h2>
+        <p class="job-title">Cohort 05 Student - Gamuda AI Academy</p>
+        <p id="bio">
+            I am a student at Gamuda AI Academy who is passionate about programming and AI.
+            I come to class every day to build my skills in web development.
+            I hope these 3 months will make me a better developer.
+        </p>
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <input type="email" placeholder="muhammad.harith@student.gamudaai.academy" readonly>
+            <input type="tel" placeholder="+60187749370" readonly>
+        </div>
+
+        <div class="skills">
+            <h3>Technical Skills</h3>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill highlight-skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Node.js</span>
+        </div>
+    </div>
+</body>
+</html>

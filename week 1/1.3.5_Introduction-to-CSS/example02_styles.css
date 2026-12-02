@@ -1,0 +1,6 @@
+/* External CSS for example02_ways-to-add-CSS.html */
+.external-css {
+  color: orange;
+  text-decoration: underline;
+  font-size: 30px;
+}

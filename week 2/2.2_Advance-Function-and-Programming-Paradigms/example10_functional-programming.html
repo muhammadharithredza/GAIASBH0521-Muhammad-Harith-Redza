@@ -1,0 +1,47 @@
+<!-- Example 10: Functional programming - pure functions, pure vs impure (slice vs splice) and currying -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functional Programming</title>
+    <script>
+        // Pure function
+        function fullName(firstName, lastName) {
+            return `${firstName} ${lastName}`;
+        }
+        console.log(fullName("Johnny", "Bravo"));
+
+        // Pure vs impure
+        const xs = [1, 2, 3, 4, 5];
+
+        // pure - same input always gives the same output
+        console.log(xs.slice(0, 3)); // [1, 2, 3]
+        console.log(xs.slice(0, 3)); // [1, 2, 3]
+        console.log(xs.slice(0, 3)); // [1, 2, 3]
+
+        // impure - changes the original array (side effect)
+        console.log(xs.splice(0, 3)); // [1, 2, 3]
+        console.log(xs.splice(0, 3)); // [4, 5]
+        console.log(xs.splice(0, 3)); // []
+
+        // Your normal function
+        const add = (a, b) => {
+            return a + b;
+        };
+        console.log(add(1, 2)); // 3
+
+        // Using currying
+        const addCurry = (a) => {
+            return (b) => {
+                return a + b;
+            };
+        };
+        console.log(addCurry(1)(2)); // 3
+    </script>
+</head>
+<body>
+    <h1>Functional Programming</h1>
+    <p>Open the browser console (F12 or right click, Inspect, Console) to see the output.</p>
+</body>
+</html>

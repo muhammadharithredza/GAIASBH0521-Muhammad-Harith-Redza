@@ -1,0 +1,52 @@
+<!-- Example 02: HTML & CSS - add internal CSS to turn the "About Me" page into a card -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img
+            src="https://images.pexels.com/photos/31458650/pexels-photo-31458650.jpeg"
+            alt="Profile Picture"
+            width="200"
+            height="300"
+        />
+
+        <h1>Hi, I am soon to be GAIA Sabah Mascot</h1>
+        <p>Glorified Cat.</p>
+
+        <hr />
+
+        <div>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Learning</span>
+        </div>
+
+        <p>I am currently learning HTML &amp; CSS!</p>
+    </div>
+</body>
+</html>

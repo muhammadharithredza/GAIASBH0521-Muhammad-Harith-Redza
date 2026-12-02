@@ -1,0 +1,185 @@
+/* Exercise 1: styles for the Book Catalog Manager */
+.book-manager {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px 20px;
+  text-align: left;
+}
+
+.book-manager h2 {
+  text-align: center;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px;
+  border: 1.5px solid #000000;
+  border-radius: 10px;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.message {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fff4d6;
+  color: #5c4400;
+  cursor: pointer;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.panel {
+  border: 1.5px solid #000000;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.panel h3 {
+  margin: 0 0 15px 0;
+}
+
+.form-panel {
+  flex: 0 0 360px;
+}
+
+.form-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.form-panel input,
+.form-panel select,
+.form-panel textarea {
+  padding: 8px;
+  font: inherit;
+  font-weight: normal;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.form-panel small {
+  font-weight: normal;
+  align-self: flex-end;
+  opacity: 0.7;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 10px;
+}
+
+.list-panel {
+  flex: 1;
+  min-width: 600px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.filters input {
+  flex: 1;
+  padding: 8px;
+}
+
+.filters select {
+  padding: 8px;
+}
+
+.table-wrapper {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-wrapper th {
+  position: sticky;
+  top: 0;
+  background: #000000;
+  color: #ffffff;
+}
+
+.table-wrapper th,
+.table-wrapper td {
+  border: 1px solid #000000;
+  padding: 8px;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.stars {
+  color: #e0a800;
+  white-space: nowrap;
+}
+
+.review {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions button {
+  margin-right: 6px;
+  padding: 6px 12px;
+}
